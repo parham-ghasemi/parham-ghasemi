@@ -5,7 +5,7 @@ Software developer from Iran, mostly interested in building things for the web a
 - **Currently working with:** Go, PostgreSQL, TypeScript, and modern web technologies.
 - **Interested in:** Backend engineering, distributed systems, developer tooling, and open source.
 - **Building:** [HamNama](https://hamnama.net), a watch-together platform for movies and TV shows.
-- **Exploring:** Linux, systems programming, and getting better at solving problems without an AI doing all the thinking.
+- **Exploring:** systems programming, and getting better at solving problems.
 
 Outside of code, you'll probably find me tweaking my Linux setup, working on side projects, or going down some technical rabbit hole.
 
