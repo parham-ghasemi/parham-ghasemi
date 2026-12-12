@@ -1,13 +1,12 @@
-### About Me 👋
+### Hey, I'm Parham 👋
 
-Hi there! I'm Parham, a passionate software developer and computer science enthusiast from Iran. I specialize in building user-friendly applications and enjoy solving complex problems with creative solutions.  
+Software developer from Iran, mostly interested in building things for the web and figuring out how systems work under the hood.
 
-- 🌟 **Interests:** Software engineering, full-stack web development.
-- 💻 **Technologies:** React, Nodejs, Expressjs, Nextjs, tailwind and more.  
-- 🎓 **Goal:** Currently researching universities to pursue a degree in computer science.  
-- 🚀 **Current Projects:**  
-  - Building a chatting app.
-  - Working on my protfolio website
+- **Currently working with:** Go, PostgreSQL, TypeScript, and modern web technologies.
+- **Interested in:** Backend engineering, distributed systems, developer tooling, and open source.
+- **Building:** [HamNama](https://hamnama.net), a watch-together platform for movies and TV shows.
+- **Exploring:** Linux, systems programming, and getting better at solving problems without an AI doing all the thinking.
 
-When I’m not coding, I’m probably learning something new about technology or customizing my dev environment. Always happy to collaborate or connect!  
-**My Email:** parham.ghasemi.1388@gmail.com
+Outside of code, you'll probably find me tweaking my Linux setup, working on side projects, or going down some technical rabbit hole.
+
+**Contact:** parham.ghasemi.1388@gmail.com 
